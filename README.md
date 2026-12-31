@@ -12,6 +12,7 @@
 ### 📫 Vamos conversar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/joelissonsantos)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-242424?style=for-the-badge)](https://jsantos-dev-sand.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:97jsantos@gmail.com)
 
 ### Tech Stack
